@@ -10,6 +10,12 @@ A full-stack hotel booking platform built for a Dubai-based operator managing fo
 
 **Live App:** https://bookmyhotel-2533954.netlify.app
 
+## Note on the Supabase Free Plan
+
+This project's database runs on the Supabase **free plan**. Free-plan projects are paused automatically after about a week without activity. If the live site loads but shows no data or an error, or if the app cannot connect when run locally, the database has probably been paused.
+
+I need to re-enable it: from my Supabase dashboard I select the paused project and click **Resume project**, and it comes back as it was, with its data and configuration. If you run into this, please contact me at danieloyakhire14@gmail.com and I will restore it.
+
 ---
 
 ## Tech Stack
