@@ -10,7 +10,7 @@ A glow-in-the-dark lost and found board for kids' camps. Finders post what they 
 
 **Live deployment:** https://fireflyfinds-2533954.netlify.app/
 
-**GitHub repository:** https://github.com/bgfh16/portfolio/tree/e3cf066616e23d9a27f231b5d070865ac1eadea2/fireflyfinds-web-application
+**GitHub repository:** https://github.com/bgfh16/portfolio/tree/main/fireflyfinds-web-application
 
 ## Note on the Supabase Free Plan
 
