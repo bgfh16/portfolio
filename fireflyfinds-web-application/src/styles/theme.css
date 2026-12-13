@@ -161,7 +161,6 @@
   color: var(--color-text);
 }
 
-/* Soft glow and a tiny lift when the button is hovered or keyboard-focused */
 .glow-button:hover,
 .glow-button:focus-visible {
   box-shadow: 0 0 1.25rem var(--color-glow);
@@ -299,7 +298,7 @@
   border-radius: 999px; /* fully rounded pill shape */
 }
 
-/* ---------- Card links and hover glow ---------- */
+/* Card links and hover glow */
 /* The card is now a link, so remove the link underline and colour */
 .item-card {
   display: block;
@@ -728,7 +727,7 @@
   appearance: none; /* switch off the browser's own arrow */
   padding-right: 2.5rem; /* keeps long text from running under our arrow */
 
-  /* Our own arrow: a small teal chevron drawn as an image */
+  /* Custom arrow: a small teal chevron drawn as an image */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%232DD4BF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 1rem center;   /* 1rem in from the right edge, centred up and down */
