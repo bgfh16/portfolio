@@ -12,6 +12,12 @@ A glow-in-the-dark lost and found board for kids' camps. Finders post what they 
 
 **GitHub repository:** https://github.com/bgfh16/portfolio/tree/e3cf066616e23d9a27f231b5d070865ac1eadea2/fireflyfinds-web-application
 
+## Note on the Supabase Free Plan
+
+This project's database runs on the Supabase **free plan**. Free-plan projects are paused automatically after about a week without activity. If the live site loads but shows no data or an error, or if the app cannot connect when run locally, the database has probably been paused.
+
+I need to re-enable it: from my Supabase dashboard I select the paused project and click **Resume project**, and it comes back as it was, with its data and configuration. If you run into this, please contact me at danieloyakhire14@gmail.com and I will restore it.
+
 ---
 
 ## Tech Stack
